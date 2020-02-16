@@ -1,4 +1,4 @@
-How to add files to Git Repository (assuming you have Git installed on your computer
+How to add files to Git Repository (assuming you have Git installed on your computer)
 
 TO FORK A REPOSITORY:
 1. Open your web browser and navigate to https://github.com/FRC-5503/2020-Team-Code
